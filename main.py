@@ -4,6 +4,8 @@ import os
 # "One Line Only: The Late-for-Work Excuse Contest" bounty. The gate
 # requires /output/entry.txt to be 1-120 UTF-8 characters, not only
 # whitespace, with no trailing newline. This line is 116 characters.
+# Twist: the cat did not just delay the narrator, it rewound the
+# calendar, so the excuse flips lateness into being seven years early.
 EXCUSE = "Sorry I'm late \u2014 my cat sat on my laptop and my calendar now thinks it's 2019, so I'm technically seven years early."
 
 def main():
